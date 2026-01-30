@@ -1,0 +1,8 @@
+{
+  "name": "LogiFlow AI - HK Smart Logistics",
+  "description": "An AI-powered logistics automation platform for Hong Kong SMEs featuring Smart Order Processing, Dynamic Dispatch, and AI Reconciliation.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
